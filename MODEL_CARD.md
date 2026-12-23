@@ -14,7 +14,7 @@ The intended benchmarks are EGTEA Gaze+, Ego4D and EgoExo4D. Checkpoint-to-split
 
 ## Weights and verification
 
-Checkpoint weights are not yet hosted in this repository. Expected paths and SHA-256 digests are documented in `checkpoints/manifest.json`.
+The initial release targets EGTEA Gaze+ only. The [manifest](checkpoints/manifest.json) records the candidate filename and SHA-256 digest. Verification against the paper and public hosting are pending.
 
 ## Limitations
 

@@ -1,11 +1,17 @@
-# ARGaze checkpoints
+# EGTEA Gaze+ checkpoint
 
-The candidate checkpoints and their SHA-256 digests are listed in `manifest.json`. Each file is approximately 376 MB. The weights are not hosted in this repository, so downloading is not available yet.
+The first release will include only the EGTEA Gaze+ checkpoint. The [manifest](manifest.json) records a candidate file and SHA-256 digest. We are still verifying its correspondence to the paper. A public download is pending.
 
-When an approved public Hugging Face repository is ready, set `hf_repo` in the manifest or run:
+From the repository root, preview the destination without downloading weights.
 
 ```bash
-python scripts/download_checkpoints.py --repo ORGANIZATION/ARGaze-checkpoints --output checkpoints
+python scripts/download_checkpoints.py --dry-run
 ```
 
-The downloader does not verify digests automatically. Compare each file with its manifest entry using `shasum -a 256 PATH`. A matching hash identifies the file. Its correspondence to the paper still requires verification.
+The expected path is `checkpoints/egteagaze/best_rollout.pyth`. The downloader does not automatically verify the digest. Once the file is available, compare the following output with the manifest before loading it.
+
+```bash
+shasum -a 256 checkpoints/egteagaze/best_rollout.pyth
+```
+
+See the [model card](../MODEL_CARD.md) for intended use and limitations.
